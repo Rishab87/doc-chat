@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+chromadb
+pymupdf
+langchain
+langchain-community
+langchain-text-splitters
+ollama
+sse-starlette
